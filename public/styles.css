@@ -1,0 +1,95 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+    padding: 0px;
+}
+/* General styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: #fff;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Weather container */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  backdrop-filter: blur(8px);
+  width: 300px;
+}
+
+/* Temperature */
+.temp p {
+  font-size: 4rem;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+/* Location and time */
+.location_time p:first-child {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.location_time p:last-child {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Weather condition */
+.condition p:last-child {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* Search bar and button */
+nav {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.search_input {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  width: 200px;
+  font-size: 1rem;
+}
+
+.search_btn {
+  background-color: #ffffff;
+  color: #0078ff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.search_btn:hover {
+  background-color: #0078ff;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .container {
+    width: 85%;
+  }
+}
